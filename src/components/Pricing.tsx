@@ -39,7 +39,7 @@ export function Pricing() {
   const premium = t.raw("premium") as { name: string; badge: string; description: string; features: string[]; cta: string };
 
   return (
-    <Section id="pricing" aria-labelledby="pricing-title">
+    <Section id="pricing" alt aria-labelledby="pricing-title">
       <div className="mx-auto max-w-2xl text-center">
         <p className="eyebrow">{t("eyebrow")}</p>
         <h2 id="pricing-title" className="mt-3 text-h2">

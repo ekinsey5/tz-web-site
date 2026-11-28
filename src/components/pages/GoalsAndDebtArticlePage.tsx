@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import {
+  CalendarCheck,
   Coins,
   Gauge,
   Heart,
@@ -29,6 +30,7 @@ const SECTIONS = [
   { key: "stayOnPace", paragraphs: 2, icon: Gauge },
   { key: "everySource", paragraphs: 2, icon: Coins },
   { key: "permissionToPause", paragraphs: 2, icon: Pause },
+  { key: "stickToGoals", paragraphs: 2, icon: CalendarCheck },
 ] as const;
 
 /** Section h2 with a tinted icon chip, matching the homepage feature cards. */
@@ -53,6 +55,7 @@ export async function GoalsAndDebtArticlePage({ locale }: { locale: Locale }) {
 
   const payOffHref = localizePath(locale, ARTICLES.payOffDebtFaster.path);
   const windfallHref = localizePath(locale, ARTICLES.windfallInterceptor.path);
+  const stickHref = localizePath(locale, ARTICLES.stickToGoals.path);
   const rich = (key: string) =>
     t.rich(key, {
       strong: (chunks) => <strong className="font-semibold text-ink-strong">{chunks}</strong>,
@@ -67,6 +70,11 @@ export async function GoalsAndDebtArticlePage({ locale }: { locale: Locale }) {
           {chunks}
         </Link>
       ),
+      link3: (chunks) => (
+        <Link href={stickHref} className="font-medium text-brand hover:underline">
+          {chunks}
+        </Link>
+      ),
     });
 
   const pageUrl = `${SITE_URL}${localizePath(locale, ARTICLE.path)}`;
@@ -78,7 +86,7 @@ export async function GoalsAndDebtArticlePage({ locale }: { locale: Locale }) {
     description: t("meta.description"),
     inLanguage: locale,
     datePublished: ARTICLE.datePublished,
-    dateModified: ARTICLE.datePublished,
+    dateModified: ARTICLE.dateModified,
     mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
     image: `${SITE_URL}/opengraph-image`,
     author: { "@type": "Organization", name: BRAND.company, url: SITE_URL },
