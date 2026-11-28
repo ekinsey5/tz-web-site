@@ -111,11 +111,12 @@ reworded** because the PRDs don't support them:
 ## Screenshots
 
 Three frames were pulled from Figma (via the Figma MCP) into `public/screenshots/`,
-and one was captured from the app:
+and two were captured from the app:
 
 | File | Source | Used in |
 | --- | --- | --- |
 | `hero.png` | Figma: Debt Crusher dashboard | Hero (`#home`) |
+| `goals.png` | App capture: Goals page with the monthly goal plan card (TZ-405) | `#goals` |
 | `insights.png` | Figma: Insights dashboard | `#insights` |
 | `coach.png` | Figma: Zero AI coach chat | `#coach` |
 | `debt-crusher.png` | App capture: Debt Crusher dashboard with the Monthly Plan card (TZ-395) | `#debt-crusher`, above the simulator |
@@ -127,6 +128,12 @@ run from tether-web with the backend + dev server up). It stubs the debt plan
 endpoints with fictitious demo debts — no real household data — and writes the
 PNG straight into this repo's `public/screenshots/`. If its pixel size changes,
 update `ratio` in `assets.ts`.
+
+`goals.png` works the same way, via
+`tether-web/tests/e2e/capture-marketing-goals.spec.ts`
+(`CAPTURE_SCREENSHOTS=1 npx playwright test tests/e2e/capture-marketing-goals.spec.ts --project=chromium`),
+with fictitious demo goals. The month in the image is the month it was captured in,
+so update `Spotlights.goals.imageAlt` in all three locales after a recapture.
 
 Below that screenshot, the `#debt-crusher` section also renders an **interactive
 client-side simulator** (`StrategySimulator.tsx`), which demonstrates the

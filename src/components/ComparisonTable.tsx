@@ -17,7 +17,7 @@ export async function ComparisonTable({ locale }: { locale: Locale }) {
   const rows = t.raw("rows") as CompareRow[];
 
   return (
-    <Section id="compare" alt aria-labelledby="compare-title">
+    <Section id="compare" aria-labelledby="compare-title">
       <div className="mx-auto max-w-2xl text-center">
         <p className="eyebrow">{t("eyebrow")}</p>
         <h2 id="compare-title" className="mt-3 text-h2">
