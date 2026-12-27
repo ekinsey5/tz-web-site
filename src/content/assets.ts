@@ -24,7 +24,7 @@ export interface ScreenshotAsset {
 const spot = (id: string) => SPOTLIGHTS.find((s) => s.id === id)!;
 
 export const SCREENSHOTS: Record<
-  "hero" | "debtCrusher" | "insights" | "coach",
+  "hero" | "debtCrusher" | "goals" | "insights" | "coach",
   ScreenshotAsset
 > = {
   hero: {
@@ -38,6 +38,12 @@ export const SCREENSHOTS: Record<
     src: spot("debt-crusher").image.src,
     available: true,
     ratio: "1184 / 836",
+  },
+  // Captured by tether-web tests/e2e/capture-marketing-goals.spec.ts (demo data).
+  goals: {
+    src: spot("goals").image.src,
+    available: true,
+    ratio: "1184 / 876",
   },
   insights: {
     src: spot("insights").image.src,

@@ -31,7 +31,7 @@ export function Faq() {
   ];
 
   return (
-    <Section id="faq" alt aria-labelledby="faq-title">
+    <Section id="faq" aria-labelledby="faq-title">
       <div className="mx-auto max-w-3xl">
         <div className="text-center">
           <p className="eyebrow">{t("eyebrow")}</p>

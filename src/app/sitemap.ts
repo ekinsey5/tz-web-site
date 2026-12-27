@@ -91,6 +91,12 @@ const GOALS_AND_DEBT_LANGUAGES = {
   es: `${SITE_URL}/es/learn/saving-while-paying-off-debt/`,
 };
 
+const STICK_TO_GOALS_LANGUAGES = {
+  "en-US": `${SITE_URL}/learn/sticking-to-your-savings-goals/`,
+  fr: `${SITE_URL}/fr/learn/sticking-to-your-savings-goals/`,
+  es: `${SITE_URL}/es/learn/sticking-to-your-savings-goals/`,
+};
+
 const CONNECT_YOUR_BANK_LANGUAGES = {
   "en-US": `${SITE_URL}/learn/connect-your-bank/`,
   fr: `${SITE_URL}/fr/learn/connect-your-bank/`,
@@ -437,6 +443,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly",
       priority: 0.6,
       alternates: { languages: GOALS_AND_DEBT_LANGUAGES },
+    },
+    {
+      url: `${SITE_URL}/learn/sticking-to-your-savings-goals/`,
+      lastModified: new Date(),
+      changeFrequency: "yearly",
+      priority: 0.6,
+      alternates: { languages: STICK_TO_GOALS_LANGUAGES },
+    },
+    {
+      url: `${SITE_URL}/fr/learn/sticking-to-your-savings-goals/`,
+      lastModified: new Date(),
+      changeFrequency: "yearly",
+      priority: 0.6,
+      alternates: { languages: STICK_TO_GOALS_LANGUAGES },
+    },
+    {
+      url: `${SITE_URL}/es/learn/sticking-to-your-savings-goals/`,
+      lastModified: new Date(),
+      changeFrequency: "yearly",
+      priority: 0.6,
+      alternates: { languages: STICK_TO_GOALS_LANGUAGES },
     },
     {
       url: `${SITE_URL}/learn/connect-your-bank/`,

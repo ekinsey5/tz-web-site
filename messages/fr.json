@@ -94,7 +94,7 @@
       },
       {
         "title": "Objectifs et jalons",
-        "body": "Définissez des objectifs d'épargne partagés, suivez votre rythme et marquez les jalons à 25/50/75/100 % à mesure que votre objectif se précise."
+        "body": "Définissez des objectifs d'épargne partagés, suivez votre rythme et marquez les jalons à 25/50/75/100 % à mesure que votre objectif se précise — puis suivez vos contributions par rapport à votre plan mensuel, avec des rappels."
       },
       {
         "title": "Accès partagé au foyer",
@@ -123,6 +123,19 @@
         "« Exporter en PDF », « Exporter en CSV » ou « Ajouter au calendrier » pour emporter votre plan"
       ],
       "imageAlt": "Tableau de bord Broyeur de dettes de Tether-Zero affichant le plan de paiements du mois avec le statut de paiement de chaque dette, un statut Dans les temps et la date de liberté financière projetée."
+    },
+    "goals": {
+      "eyebrow": "Objectifs",
+      "heading": "Fixez l’objectif, puis suivez-le mois après mois.",
+      "body": "Chaque objectif a son montant mensuel, réparti par paie avec un calendrier de paie. Voyez le budgété et le transféré, rattrapez un retard et recevez un rappel au moment de virer l’argent.",
+      "bullets": [
+        "Un plan mensuel d’objectifs, réparti par jour de paie",
+        "Un statut « Budgété » puis transféré qui enregistre les dépôts clairement correspondants sur les comptes d’épargne liés à partir des transactions synchronisées — les virements vers un compte partagé attendent votre vérification",
+        "Un rythme « Dans les temps », « En avance », « En retard » ou « En danger », avec des options de rattrapage en cas de retard",
+        "Des rappels de paie et de virement, dans l’application et par e-mail",
+        "« Exporter en PDF », « Exporter en CSV » ou « Ajouter au calendrier » pour emporter votre plan"
+      ],
+      "imageAlt": "Page Objectifs de Tether-Zero (interface en anglais) montrant le plan de novembre : trois objectifs d’épargne avec leurs montants mensuels, des rythmes dans les temps, en retard et en avance, l’argent budgété et transféré, deux jours de paie et un bouton pour tout financer."
     },
     "insights": {
       "eyebrow": "Tableau de bord Liberté et analyses",
@@ -186,6 +199,12 @@
         "tetherZero": "Accès basé sur les rôles (Admin/Lecteur)",
         "ynab": "Identifiants partagés",
         "everyDollar": "Identifiants partagés"
+      },
+      {
+        "capability": "Objectifs d’épargne",
+        "tetherZero": "Objectifs + suivi du plan mensuel",
+        "ynab": "Cibles d’épargne par catégorie",
+        "everyDollar": "Fonds d’épargne"
       }
     ],
     "footnote": "La comparaison reflète l'orientation produit de Tether-Zero et est fournie à titre indicatif. Les capacités des concurrents évoluent avec le temps — vérifiez auprès de chaque fournisseur pour les détails actuels."
@@ -261,6 +280,10 @@
       {
         "q": "Tether-Zero me rappellera-t-il quand un paiement de dette arrive à échéance ?",
         "a": "Oui. Dès qu’une dette a une date d’échéance, Tether-Zero envoie des rappels dans l’application et par e-mail, 1, 3, 5 ou 7 jours avant l’échéance du paiement — c’est vous qui choisissez le délai. Vous pouvez désactiver chaque type de rappel dans « Paramètres de notification ». Les rappels ne sont jamais envoyés par SMS."
+      },
+      {
+        "q": "Tether-Zero me rappellera-t-il de transférer de l’argent vers mes objectifs d’épargne ?",
+        "a": "Oui. Les administrateurs et les éditeurs reçoivent des rappels dans l’application et par e-mail : leurs jours de paie, une fois leur calendrier de paie ajouté, et lorsque l’argent budgété pour un objectif n’a pas encore été transféré vers son compte d’épargne lié. Ce second rappel arrive « 2 jours après la paie » ou à un jour du mois choisi (« Le … du mois ») ; vous pouvez aussi choisir « Pas de rappel ». Chaque type de rappel peut être désactivé dans « Paramètres de notification ». Les e-mails ne contiennent aucun montant, sauf si vous activez « Inclure les montants en dollars dans les e-mails ». Aucun SMS n’est envoyé. Tether-Zero ne déplace jamais d’argent entre vos comptes — c’est vous qui effectuez le virement auprès de votre banque."
       }
     ]
   },
@@ -358,6 +381,10 @@
       "goalsAndDebt": {
         "title": "Épargner pour un rêve tout en écrasant vos dettes : objectifs et dettes, sans culpabilité",
         "excerpt": "Épargner pour un voyage en remboursant ses cartes carbure d’habitude à la culpabilité. Tether-Zero chiffre le compromis — de combien de mois votre date de liberté recule — et vous laisse choisir en toute connaissance."
+      },
+      "stickToGoals": {
+        "title": "Tenir ses objectifs d’épargne : plan mensuel, rappels et rattrapage",
+        "excerpt": "Fixer un montant cible est la partie facile. Tether-Zero transforme chaque objectif en plan mensuel réparti par jour de paie, montre ce qui est budgété et réellement transféré, et propose des solutions en cas de retard."
       },
       "connectYourBank": {
         "title": "Faites entrer votre argent dans Tether-Zero : connexion bancaire, importation de fichiers et catégorisation automatique",
@@ -978,9 +1005,59 @@
         "p1": "Certains mois, la réponse n’est ni la culpabilité ni l’effort — c’est « pas maintenant ». Tether-Zero met un objectif en pause en deux gestes : la progression reste, l’historique reste, la photo reste ; les contributions cessent simplement de compter contre votre rythme jusqu’à la reprise. Faire pause n’est pas abandonner, et l’application est construite pour connaître la différence.",
         "p2": "Les priorités se réordonnent d’un glissement quand la vie se réordonne, et un objectif créé en janvier peut laisser passer un printemps difficile sans un seul dollar effacé. C’est la thèse discrète de toute la fonctionnalité : un plan ne survit au réel que si vouloir, ralentir et recommencer sont des coups permis. Chiffrez les compromis, célébrez les jalons, faites pause sans pénalité — et les deux dates de cette carte d’avertissement finiront par arriver."
       },
+      "stickToGoals": {
+        "heading": "Tenez vos objectifs",
+        "p1": "Une date cible n’aide que si chaque mois reçoit sa part. Tether-Zero transforme vos objectifs actifs en plan mensuel — une carte au nom du mois, comme « Objectifs pour mars » — avec un montant pour chaque objectif. De l’argent transféré autrement ? Utilisez <strong>Enregistrer une contribution</strong> pour le noter vous-même.",
+        "p2": "Quand un objectif dérape, <strong>Rattraper</strong> présente vos options, comme une contribution ponctuelle, un montant mensuel plus élevé ou une date cible repoussée, et le <strong>Bilan des objectifs</strong> récapitule chaque mois. Découvrez toute la routine dans <link3>tenir ses objectifs d’épargne</link3>."
+      },
       "cta": {
         "heading": "Nommez le rêve. Gardez la date.",
         "body": "Commencez votre essai gratuit de 30 jours — configurez votre Debt Crusher, créez votre premier objectif, et voyez exactement ce que coûtent les deux futurs avant de choisir.",
+        "button": "Commencez votre essai gratuit de 30 jours"
+      }
+    },
+    "stickToGoals": {
+      "meta": {
+        "title": "Tenir ses objectifs d’épargne",
+        "description": "Transformez vos objectifs d’épargne en plan mensuel : répartition par paie, argent budgété et transféré, rappels, rattrapage en cas de retard et bilan mensuel."
+      },
+      "title": "Tenir ses objectifs d’épargne : plan mensuel, rappels et rattrapage",
+      "intro": {
+        "p1": "Nommer un objectif prend une minute. Le financer demande des mois de paies ordinaires, chacune avec ses demandes concurrentes. La plupart des objectifs d’épargne ne sont pas abandonnés d’un coup : on saute un mois, puis un autre, jusqu’à ce que la date cible ne veuille plus rien dire.",
+        "p2": "Si vous avez déjà <link>fait de la place à vos objectifs à côté de votre plan de remboursement</link>, voici la suite : Tether-Zero transforme chaque objectif en tâche du mois, montre où il en est et vous dit clairement quand il a besoin d’attention."
+      },
+      "monthlyPlan": {
+        "heading": "La part du mois, paie après paie",
+        "p1": "La page Objectifs s’ouvre sur une carte de plan au nom du mois — « Objectifs pour mars », par exemple. Chaque objectif actif reçoit un montant pour le mois : la question n’est plus « à quelle distance est l’arrivée ? » mais « que demande ce mois-ci ? »",
+        "p2": "Ajoutez <strong>Mon calendrier de paie</strong> et chaque montant est réparti entre vos jours de paie, pour voir quelle paie couvre quoi. <strong>Tout financer</strong> finance vos objectifs au rythme suggéré en une seule étape, en réduisant les montants si l’argent à affecter n’en couvre qu’une partie. Vous préparez ce budget pour la première fois ? Commencez par <link2>votre premier budget</link2>."
+      },
+      "moved": {
+        "heading": "Budgété ne veut pas dire transféré",
+        "p1": "Pour un objectif lié à un compte d’épargne, le plan suit deux étapes : l’argent est budgété, puis il arrive réellement sur le compte. Lorsqu’un seul objectif actif est lié à ce compte et qu’un dépôt synchronisé correspond clairement au plan, Tether-Zero l’enregistre pour vous. Les virements vers un compte partagé, et ceux qui ne correspondent pas clairement, attendent votre vérification. L’argent transféré autrement se note avec <strong>Enregistrer une contribution</strong>.",
+        "p2": "Tether-Zero ne déplace jamais d’argent entre vos comptes bancaires. <strong>Rendre récurrent</strong> enregistre le virement attendu pour qu’il puisse être rapproché ; mettez en place le virement automatique lui-même auprès de votre banque."
+      },
+      "onTrack": {
+        "heading": "Le rythme, et un chemin de retour",
+        "p1": "Chaque objectif affiche son rythme : <strong>Dans les temps</strong>, <strong>En avance</strong>, <strong>En retard</strong> ou <strong>En danger</strong>. Ouvrez <strong>Voir le calendrier</strong> pour la vue mois par mois, et essayez <strong>Et si j’épargnais plus ?</strong> pour voir comment un autre montant change la date d’arrivée.",
+        "p2": "Si un objectif prend du retard, <strong>Rattraper</strong> propose des solutions, comme une contribution ponctuelle, un montant mensuel plus élevé ou une date cible repoussée. Si les besoins de l’objectif se sont écartés du plan du mois, <strong>Recalculer</strong> le met à jour."
+      },
+      "reminders": {
+        "heading": "Des rappels au bon moment",
+        "p1": "Les administrateurs et les éditeurs qui ajoutent leur calendrier de paie reçoivent des rappels de paie indiquant ce qu’il faut mettre de côté, et peuvent aussi être relancés quand l’argent budgété n’a pas encore été transféré. Sous <strong>Me rappeler de transférer l’argent des objectifs</strong>, choisissez « 2 jours après la paie », un jour précis du mois ou « Pas de rappel ».",
+        "p2": "Les rappels arrivent dans l’application et par e-mail, et chaque type peut être désactivé dans <strong>Paramètres de notification</strong>. Les e-mails n’affichent aucun montant sans votre accord, et rien n’est envoyé par SMS."
+      },
+      "checkIn": {
+        "heading": "Faites le bilan, puis réaffectez",
+        "p1": "Le <strong>Bilan des objectifs</strong> revient sur le mois — ce qui était prévu pour chaque objectif face à ce qui a été épargné, et ce qui est terminé — puis donne un aperçu du plan suivant.",
+        "p2": "Quand un objectif est entièrement financé, son montant mensuel ne retourne pas simplement dans les dépenses. Tether-Zero demande où il doit aller ensuite : un autre objectif, votre plan de remboursement si vous en avez un, ou le budget."
+      },
+      "export": {
+        "heading": "Emportez le plan",
+        "p1": "Sur la carte du plan, <strong>Exporter en CSV</strong> vous donne une copie pour tableur, et <strong>Ajouter au calendrier</strong> télécharge vos prochains versements dans l’agenda que vous consultez déjà. Pour le PDF d’un seul objectif, ouvrez <strong>Voir le calendrier</strong> et choisissez <strong>Exporter en PDF</strong>."
+      },
+      "cta": {
+        "heading": "Donnez à chaque objectif une prochaine étape",
+        "body": "Commencez votre essai gratuit de 30 jours, créez un objectif d’épargne et voyez ce que ce mois lui demande.",
         "button": "Commencez votre essai gratuit de 30 jours"
       }
     },

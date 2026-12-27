@@ -109,13 +109,13 @@ export const FEATURE_ICONS = [
 ] as const;
 
 /* ------------------------------------------------------------------ */
-/* Feature spotlights (#debt-crusher, #insights, #coach)               */
+/* Feature spotlights (#debt-crusher, #goals, #insights, #coach)       */
 /* Copy lives in messages.Spotlights.<id>; this is just the structure. */
 /* ------------------------------------------------------------------ */
 
 export interface SpotlightMeta {
   id: string;
-  messageKey: "debtCrusher" | "insights" | "coach";
+  messageKey: "debtCrusher" | "goals" | "insights" | "coach";
   image: { src: string };
   /** Image side on desktop. */
   imageSide: "left" | "right";
@@ -129,16 +129,22 @@ export const SPOTLIGHTS: SpotlightMeta[] = [
     imageSide: "right",
   },
   {
+    id: "goals",
+    messageKey: "goals",
+    image: { src: "/screenshots/goals.png" },
+    imageSide: "left",
+  },
+  {
     id: "insights",
     messageKey: "insights",
     image: { src: "/screenshots/insights.png" },
-    imageSide: "left",
+    imageSide: "right",
   },
   {
     id: "coach",
     messageKey: "coach",
     image: { src: "/screenshots/coach.png" },
-    imageSide: "right",
+    imageSide: "left",
   },
 ];
 
@@ -245,8 +251,16 @@ export const ARTICLES = {
   goalsAndDebt: {
     slug: "saving-while-paying-off-debt",
     path: "/learn/saving-while-paying-off-debt/",
-    /** ISO date for Article JSON-LD datePublished/dateModified. */
+    /** ISO date for Article JSON-LD datePublished. */
     datePublished: "2026-08-28",
+    /** ISO date for Article JSON-LD dateModified ("Stick to your goals" section, TZ-405). */
+    dateModified: "2026-11-28",
+  },
+  stickToGoals: {
+    slug: "sticking-to-your-savings-goals",
+    path: "/learn/sticking-to-your-savings-goals/",
+    /** ISO date for Article JSON-LD datePublished/dateModified. */
+    datePublished: "2026-11-28",
   },
   connectYourBank: {
     slug: "connect-your-bank",
@@ -303,6 +317,7 @@ export const LEARN_JOURNEY = [
       "windfallInterceptor",
       "canIAffordThis",
       "goalsAndDebt",
+      "stickToGoals",
     ],
   },
   { stage: "coachRefine", articles: ["moneyStory", "aiFinancialCoach"] },
@@ -366,4 +381,7 @@ export const PLACEHOLDERS: string[] = [
   "TZ-395 RELEASE GATE: the Debt Plan Adherence copy (home Debt Crusher spotlight + screenshot, Features 'Debt Crusher Engine', FAQ reminder item, Compare 'Debt strategy' row, the 'Stick to the plan' section of /learn/pay-off-debt-faster, and /learn/sticking-to-your-debt-plan) must NOT be deployed until tether-web feature/TZ-313-debt-plan-adherence is merged and every PostHog Debt Plan phase flag is on in production.",
   "Compare table 'Debt strategy' Tether-Zero cell changed to 'Simulator + monthly plan tracking' — approved by the product owner 2026-11-23 (TZ-395).",
   "/learn/sticking-to-your-debt-plan links only to other /learn articles: the TZ-385 Help Center articles live inside the app with no public URL (TZ-395). Add links if a public Help Center ships.",
+  "TZ-405 RELEASE GATE: the Goal Plan Adherence copy (home Goals spotlight + screenshot, Features 'Goals & milestones', FAQ savings-goal reminder item, Compare 'Savings goals' row, the 'Stick to your goals' section of /learn/saving-while-paying-off-debt, and /learn/sticking-to-your-savings-goals) must NOT be deployed until tether-web feature/TZ-346-goal-plan-adherence is merged and every phase it describes is enabled in production (backend app.goal-plan.phases-enabled, and PostHog goal_plan_adherence_enabled not set to false).",
+  "Compare table 'Savings goals' row ('Goals + monthly plan tracking'; YNAB 'Category savings targets'; EveryDollar 'Savings funds') — approved by the product owner 2026-11-28 (TZ-405).",
+  "/learn/sticking-to-your-savings-goals links only to other /learn articles: the TZ-392 Help Center articles live inside the app with no public URL (TZ-405). Add links if a public Help Center ships.",
 ];

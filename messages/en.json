@@ -94,7 +94,7 @@
       },
       {
         "title": "Goals & milestones",
-        "body": "Set shared savings goals, track pacing, and mark milestones at 25/50/75/100% as your goal image comes into focus."
+        "body": "Set shared savings goals, track pacing, and mark milestones at 25/50/75/100% as your goal image comes into focus — then track contributions against your monthly plan, with reminders."
       },
       {
         "title": "Shared household access",
@@ -123,6 +123,19 @@
         "“Export as PDF”, “Export as CSV” or “Add to calendar” to take your plan with you"
       ],
       "imageAlt": "Tether-Zero Debt Crusher dashboard showing this month's payment plan with each debt's payment status, an On track status and the projected debt-free date."
+    },
+    "goals": {
+      "eyebrow": "Goals",
+      "heading": "Set the goal, then follow it month by month.",
+      "body": "Each savings goal gets a monthly amount, split across paydays once you add a pay schedule. See what’s budgeted and what’s actually moved, catch up when you fall behind, and get reminded when it’s time to move the money.",
+      "bullets": [
+        "A monthly goal plan, split across paydays",
+        "“Budgeted” vs. moved status that records clear-match deposits into linked savings accounts from synced transactions — transfers into shared accounts wait for your review",
+        "“On track”, “Ahead”, “Behind” or “At risk” pacing, with catch-up options when you fall behind",
+        "Payday and move-money reminders in the app and by email",
+        "“Export PDF”, “Export CSV” or “Add to calendar” to take your plan with you"
+      ],
+      "imageAlt": "Tether-Zero Goals page showing the November goal plan: three savings goals with monthly amounts, On track, Behind and Ahead pacing, budgeted and moved progress, two paydays and a Fund all button."
     },
     "insights": {
       "eyebrow": "Freedom Dashboard & Insights",
@@ -186,6 +199,12 @@
         "tetherZero": "Role-based access (Admin/Viewer)",
         "ynab": "Shared login",
         "everyDollar": "Shared login"
+      },
+      {
+        "capability": "Savings goals",
+        "tetherZero": "Goals + monthly plan tracking",
+        "ynab": "Category savings targets",
+        "everyDollar": "Savings funds"
       }
     ],
     "footnote": "Comparison reflects Tether-Zero's product focus and is provided for general guidance. Competitor capabilities change over time — check each provider for current details."
@@ -261,6 +280,10 @@
       {
         "q": "Will Tether-Zero remind me when a debt payment is due?",
         "a": "Yes. Once a debt has a due date, Tether-Zero sends due-date reminders in the app and by email, 1, 3, 5 or 7 days before the payment is due — you choose the lead time. You can turn off each type of reminder in Notification settings. Reminders are never sent by text message (SMS)."
+      },
+      {
+        "q": "Will Tether-Zero remind me to move money to my savings goals?",
+        "a": "Yes. Admins and editors get reminders in the app and by email: on their paydays, once they add their pay schedule, and when money budgeted for a goal hasn’t been moved to its linked savings account yet. That second reminder is timed “2 days after payday” or “On day {day} of the month”; you can also choose “Don't remind me”. Each type of reminder can be turned off in Notification settings. Emails contain no dollar amounts unless you turn on “Include dollar amounts in emails”. No text messages (SMS) are sent. Tether-Zero never moves money between your accounts — you make the transfer at your bank."
       }
     ]
   },
@@ -358,6 +381,10 @@
       "goalsAndDebt": {
         "title": "Saving for a Dream While Killing Your Debt: Goals and Debt Without the Guilt",
         "excerpt": "Saving for a trip while paying down cards usually runs on guilt. Tether-Zero prices the trade-off — how many months your debt-free date slips — and lets you choose with open eyes."
+      },
+      "stickToGoals": {
+        "title": "Sticking to Your Savings Goals: Monthly Plans, Reminders and Catch-Up",
+        "excerpt": "Setting a target is the easy part. Tether-Zero turns each goal into a monthly plan split across paydays, shows what’s budgeted and what’s actually moved, and offers ways back when you fall behind."
       },
       "connectYourBank": {
         "title": "Get Your Money Into Tether-Zero: Bank Linking, File Imports, and Auto-Categorization",
@@ -978,9 +1005,59 @@
         "p1": "Some months the answer is neither guilt nor grind — it's “not right now.” Tether-Zero lets you pause a goal in two taps: the progress stays, the history stays, the photo stays; contributions simply stop counting against your pace until you resume. Pausing is not quitting, and the app is built to know the difference.",
         "p2": "Priorities drag into a new order when life reorders itself, and a goal you created in January can wait out a rough spring without a single deleted dollar. That is the quiet thesis of the whole feature: a plan survives contact with real life only if wanting things, slowing down, and starting again are all legal moves. Price the trade-offs, celebrate the milestones, pause without penalty — and both dates on that warning card eventually arrive."
       },
+      "stickToGoals": {
+        "heading": "Stick to your goals",
+        "p1": "A target date only helps if this month gets its share. Tether-Zero turns your active goals into a monthly plan — a card named for the month, such as “March Goals” — with an amount for each goal. Money moved some other way? Use <strong>Record contribution</strong> to log it yourself.",
+        "p2": "When a goal slips, <strong>Catch up</strong> shows your options, such as a one-time contribution, a higher monthly amount or a later target date, and the <strong>Goals check-in</strong> recaps each month. See the full routine in <link3>sticking to your savings goals</link3>."
+      },
       "cta": {
         "heading": "Name the dream. Keep the date.",
         "body": "Start your 30-day free trial — set up your Debt Crusher, create your first goal, and see exactly what both futures cost before you choose either.",
+        "button": "Start your 30-day free trial"
+      }
+    },
+    "stickToGoals": {
+      "meta": {
+        "title": "Sticking to Your Savings Goals",
+        "description": "Turn savings goals into a monthly plan: split it across paydays, see budgeted vs. moved money, get reminders, catch up when you fall behind and check in monthly."
+      },
+      "title": "Sticking to Your Savings Goals: Monthly Plans, Reminders and Catch-Up",
+      "intro": {
+        "p1": "Naming a goal takes a minute. Funding it takes months of ordinary paydays, each with its own competing claims. Most savings goals aren’t abandoned in a dramatic moment — they just get skipped once, then again, until the target date stops meaning anything.",
+        "p2": "If you’ve already <link>made room for goals alongside your debt plan</link>, this is the follow-through: Tether-Zero turns each goal into this month’s to-do, shows how far along it is, and tells you plainly when it needs attention."
+      },
+      "monthlyPlan": {
+        "heading": "This month’s share, payday by payday",
+        "p1": "The Goals page leads with a plan card named for the month — “March Goals”, for example. Each active goal gets an amount for the month, so the question changes from “how far is the finish line?” to “what does this month need?”",
+        "p2": "Add <strong>My pay schedule</strong> and each amount is split across paydays, so you can see which paycheck covers what. <strong>Fund all</strong> funds your goals at their suggested pace in one step, trimming the amounts if the money you have to assign only partly covers them. Planning that budget for the first time? Start with <link2>your first budget</link2>."
+      },
+      "moved": {
+        "heading": "Budgeted is not the same as moved",
+        "p1": "For a goal linked to a savings account, the plan tracks two steps: the money is budgeted, and then it actually reaches the account. When exactly one active goal is linked to that account and a synced deposit clearly matches the plan, Tether-Zero records it for you. Transfers into a shared account, and transfers that don’t clearly match, wait for your review. Money moved some other way can be logged with <strong>Record contribution</strong>.",
+        "p2": "Tether-Zero never moves money between your bank accounts. <strong>Make recurring</strong> records the transfer you expect, so it’s ready to be matched; set up the automatic transfer itself at your bank."
+      },
+      "onTrack": {
+        "heading": "Pacing, and a way back",
+        "p1": "Each goal carries a pacing status: <strong>On track</strong>, <strong>Ahead</strong>, <strong>Behind</strong> or <strong>At risk</strong>. Open <strong>See schedule</strong> for the month-by-month view, and try <strong>What if I saved more?</strong> to see how a different amount changes the finish date.",
+        "p2": "If a goal falls behind, <strong>Catch up</strong> offers ways back, such as a one-time contribution, a higher monthly amount or a later target date. If what the goal needs has drifted from this month’s plan, <strong>Recalculate</strong> updates it."
+      },
+      "reminders": {
+        "heading": "Reminders at the moments that matter",
+        "p1": "Admins and editors who add their pay schedule get payday reminders listing what to set aside, and can also get a nudge when budgeted money hasn’t been moved yet. Under <strong>Remind me to move goal money</strong>, choose “2 days after payday” or a set day of the month, or “Don't remind me”.",
+        "p2": "Reminders arrive in the app and by email, and each type can be switched off in <strong>Notification settings</strong>. Emails leave out dollar amounts unless you opt in, and nothing is sent by text message."
+      },
+      "checkIn": {
+        "heading": "Check in monthly, then roll it forward",
+        "p1": "The <strong>Goals check-in</strong> looks back at the month — what was planned for each goal against what was saved, and what was completed — then previews the next month’s plan.",
+        "p2": "When a goal is fully funded, its monthly amount doesn’t just drift back into spending. Tether-Zero asks where it should go next: another goal, your debt plan if you use one, or back to the budget."
+      },
+      "export": {
+        "heading": "Take the plan with you",
+        "p1": "On the plan card, <strong>Export CSV</strong> gives you a spreadsheet copy, and <strong>Add to calendar</strong> downloads your upcoming installments into the calendar you already check. For a PDF of a single goal, open <strong>See schedule</strong> and choose <strong>Export PDF</strong>."
+      },
+      "cta": {
+        "heading": "Give every goal a next step",
+        "body": "Start your 30-day free trial, create a savings goal and see what this month asks of it.",
         "button": "Start your 30-day free trial"
       }
     },

@@ -94,7 +94,7 @@
       },
       {
         "title": "Metas e hitos",
-        "body": "Establece metas de ahorro compartidas, sigue tu ritmo y marca hitos en 25/50/75/100 % a medida que tu meta toma forma."
+        "body": "Establece metas de ahorro compartidas, sigue tu ritmo y marca hitos en 25/50/75/100 % a medida que tu meta toma forma; después sigue tus aportes frente a tu plan mensual, con recordatorios."
       },
       {
         "title": "Acceso compartido del hogar",
@@ -123,6 +123,19 @@
         "«Exportar como PDF», «Exportar como CSV» o «Añadir al calendario» para llevarte tu plan"
       ],
       "imageAlt": "Panel del Triturador de deudas de Tether-Zero que muestra el plan de pagos del mes con el estado de pago de cada deuda, un estado Al día y la fecha de libertad financiera proyectada."
+    },
+    "goals": {
+      "eyebrow": "Metas",
+      "heading": "Fija la meta y síguela mes a mes.",
+      "body": "Cada meta tiene su monto mensual, repartido por pagos con un calendario de pago. Mira lo presupuestado y lo transferido, ponte al día si te retrasas y recibe un aviso para mover el dinero.",
+      "bullets": [
+        "Un plan mensual de metas, repartido entre tus días de pago",
+        "Un estado «Presupuestado» y luego transferido que registra los depósitos que coinciden claramente en cuentas de ahorro vinculadas a partir de las transacciones sincronizadas; las transferencias a cuentas compartidas esperan tu revisión",
+        "Ritmo «Al ritmo», «Adelantado», «Retrasado» o «En riesgo», con opciones para ponerte al día si te retrasas",
+        "Recordatorios de pago y de transferencia, en la aplicación y por correo",
+        "«Exportar PDF», «Exportar CSV» o «Agregar al calendario» para llevarte tu plan"
+      ],
+      "imageAlt": "Página Objetivos de Tether-Zero (interfaz en inglés) con el plan de noviembre: tres metas de ahorro con sus montos mensuales, indicadores de ritmo (al ritmo, retrasado y adelantado), dinero presupuestado y transferido, dos días de pago y un botón para financiar todo."
     },
     "insights": {
       "eyebrow": "Panel de Libertad y análisis",
@@ -186,6 +199,12 @@
         "tetherZero": "Acceso basado en roles (Admin/Espectador)",
         "ynab": "Inicio de sesión compartido",
         "everyDollar": "Inicio de sesión compartido"
+      },
+      {
+        "capability": "Metas de ahorro",
+        "tetherZero": "Metas + seguimiento del plan mensual",
+        "ynab": "Objetivos de ahorro por categoría",
+        "everyDollar": "Fondos de ahorro"
       }
     ],
     "footnote": "La comparación refleja el enfoque de producto de Tether-Zero y se proporciona a modo de orientación general. Las capacidades de la competencia cambian con el tiempo — consulta a cada proveedor para conocer los detalles actuales."
@@ -261,6 +280,10 @@
       {
         "q": "¿Tether-Zero me recordará cuándo vence un pago de deuda?",
         "a": "Sí. Cuando una deuda tiene fecha de vencimiento, Tether-Zero envía recordatorios en la aplicación y por correo electrónico 1, 3, 5 o 7 días antes de que venza el pago; tú eliges la anticipación. Puedes desactivar cada tipo de recordatorio en «Configuración de notificaciones». Los recordatorios nunca se envían por mensaje de texto (SMS)."
+      },
+      {
+        "q": "¿Tether-Zero me recordará transferir dinero a mis metas de ahorro?",
+        "a": "Sí. Los administradores y editores reciben recordatorios en la aplicación y por correo electrónico: en sus días de pago, una vez que agreguen su calendario de pago, y cuando el dinero presupuestado para una meta todavía no se ha transferido a su cuenta de ahorro vinculada. Este segundo aviso llega «2 días después del pago» o un día del mes que elijas («El día … del mes»); también puedes elegir «No recordarme». Cada tipo de recordatorio se puede desactivar en «Configuración de notificaciones». Los correos no incluyen montos a menos que actives «Incluir montos en dólares en los correos». No se envían mensajes de texto (SMS). Tether-Zero nunca mueve dinero entre tus cuentas: la transferencia la haces tú en tu banco."
       }
     ]
   },
@@ -358,6 +381,10 @@
       "goalsAndDebt": {
         "title": "Ahorrar para un sueño mientras aplastas tu deuda: objetivos y deudas sin culpa",
         "excerpt": "Ahorrar para un viaje mientras pagas tarjetas suele alimentarse de culpa. Tether-Zero pone número al intercambio — cuántos meses se retrasa tu fecha de libertad — y te deja elegir con los ojos abiertos."
+      },
+      "stickToGoals": {
+        "title": "Cumple tus metas de ahorro: plan mensual, recordatorios y cómo ponerte al día",
+        "excerpt": "Fijar un monto es lo fácil. Tether-Zero convierte cada meta en un plan mensual repartido entre tus días de pago, muestra lo presupuestado y lo realmente transferido, y ofrece salidas cuando te retrasas."
       },
       "connectYourBank": {
         "title": "Lleva tu dinero a Tether-Zero: conexión bancaria, importación de archivos y categorización automática",
@@ -978,9 +1005,59 @@
         "p1": "Hay meses en que la respuesta no es ni culpa ni esfuerzo — es «ahora no». Tether-Zero pausa un objetivo en dos toques: el progreso queda, el historial queda, la foto queda; las contribuciones simplemente dejan de contar contra tu ritmo hasta que reanudes. Pausar no es rendirse, y la aplicación está construida para conocer la diferencia.",
         "p2": "Las prioridades se reordenan arrastrando cuando la vida se reordena, y un objetivo creado en enero puede esperar una primavera difícil sin borrar un solo dólar. Esa es la tesis silenciosa de toda la función: un plan solo sobrevive al contacto con la vida real si querer cosas, bajar el ritmo y volver a empezar son jugadas permitidas. Ponle precio a los intercambios, celebra los hitos, pausa sin castigo — y las dos fechas de aquella tarjeta de advertencia acabarán llegando."
       },
+      "stickToGoals": {
+        "heading": "Cumple tus metas",
+        "p1": "Una fecha objetivo solo ayuda si cada mes recibe su parte. Tether-Zero convierte tus metas activas en un plan mensual —una tarjeta con el nombre del mes, como «Metas de marzo»— con un monto para cada meta. ¿Moviste dinero de otra forma? Usa <strong>Registrar aporte</strong> para anotarlo tú.",
+        "p2": "Cuando una meta se desvía, <strong>Ponerse al día</strong> muestra tus opciones, como un aporte único, un monto mensual mayor o una fecha posterior, y la <strong>Revisión de metas</strong> resume cada mes. Conoce la rutina completa en <link3>cómo cumplir tus metas de ahorro</link3>."
+      },
       "cta": {
         "heading": "Ponle nombre al sueño. Conserva la fecha.",
         "body": "Comienza tu prueba gratuita de 30 días — configura tu Debt Crusher, crea tu primer objetivo y ve exactamente lo que cuestan ambos futuros antes de elegir.",
+        "button": "Comienza tu prueba gratuita de 30 días"
+      }
+    },
+    "stickToGoals": {
+      "meta": {
+        "title": "Cumple tus metas de ahorro",
+        "description": "Convierte tus metas de ahorro en un plan mensual: reparto por pago, dinero presupuestado y transferido, recordatorios, cómo ponerte al día y revisión mensual."
+      },
+      "title": "Cumple tus metas de ahorro: plan mensual, recordatorios y cómo ponerte al día",
+      "intro": {
+        "p1": "Poner nombre a una meta toma un minuto. Financiarla toma meses de pagos corrientes, cada uno con sus propias exigencias. La mayoría de las metas de ahorro no se abandonan de golpe: se salta un mes, luego otro, hasta que la fecha objetivo deja de significar algo.",
+        "p2": "Si ya <link>hiciste espacio para tus metas junto a tu plan de deudas</link>, esto es la continuación: Tether-Zero convierte cada meta en la tarea del mes, muestra cuánto llevas y te dice con claridad cuándo necesita atención."
+      },
+      "monthlyPlan": {
+        "heading": "La parte de este mes, pago a pago",
+        "p1": "La página Objetivos empieza con una tarjeta de plan con el nombre del mes: «Metas de marzo», por ejemplo. Cada meta activa recibe un monto para el mes, así que la pregunta pasa de «¿cuánto falta?» a «¿qué necesita este mes?»",
+        "p2": "Agrega <strong>Mi calendario de pago</strong> y cada monto se reparte entre tus días de pago, para ver qué pago cubre qué. <strong>Financiar todo</strong> financia tus metas al ritmo sugerido en un solo paso y reduce los montos si el dinero por asignar solo los cubre en parte. ¿Es tu primer presupuesto? Empieza por <link2>tu primer presupuesto</link2>."
+      },
+      "moved": {
+        "heading": "Presupuestado no es lo mismo que transferido",
+        "p1": "En una meta vinculada a una cuenta de ahorro, el plan sigue dos pasos: el dinero se presupuesta y luego llega de verdad a la cuenta. Cuando hay exactamente una meta activa vinculada a esa cuenta y un depósito sincronizado coincide claramente con el plan, Tether-Zero lo registra por ti. Las transferencias a una cuenta compartida, y las que no coinciden claramente, esperan tu revisión. El dinero movido de otra forma se anota con <strong>Registrar aporte</strong>.",
+        "p2": "Tether-Zero nunca mueve dinero entre tus cuentas bancarias. <strong>Hacer recurrente</strong> registra la transferencia que esperas para poder emparejarla; la transferencia automática la configuras tú en tu banco."
+      },
+      "onTrack": {
+        "heading": "El ritmo, y una forma de volver",
+        "p1": "Cada meta muestra su ritmo: <strong>Al ritmo</strong>, <strong>Adelantado</strong>, <strong>Retrasado</strong> o <strong>En riesgo</strong>. Abre <strong>Ver calendario</strong> para la vista mes a mes y prueba <strong>¿Y si ahorro más?</strong> para ver cómo otro monto cambia la fecha de llegada.",
+        "p2": "Si una meta se retrasa, <strong>Ponerse al día</strong> ofrece salidas, como un aporte único, un monto mensual mayor o una fecha posterior. Si lo que la meta necesita se ha alejado del plan del mes, <strong>Recalcular</strong> lo actualiza."
+      },
+      "reminders": {
+        "heading": "Recordatorios en el momento justo",
+        "p1": "Los administradores y editores que agregan su calendario de pago reciben avisos el día de pago con lo que deben apartar, y también pueden recibir un aviso cuando el dinero presupuestado aún no se ha transferido. En <strong>Recordarme transferir el dinero de las metas</strong>, elige «2 días después del pago», un día fijo del mes o «No recordarme».",
+        "p2": "Los recordatorios llegan en la aplicación y por correo, y cada tipo se puede desactivar en <strong>Configuración de notificaciones</strong>. Los correos omiten los montos a menos que lo autorices, y nada se envía por mensaje de texto."
+      },
+      "checkIn": {
+        "heading": "Revisa cada mes y reasigna",
+        "p1": "La <strong>Revisión de metas</strong> repasa el mes —lo planeado para cada meta frente a lo ahorrado, y lo que se completó— y después adelanta el plan siguiente.",
+        "p2": "Cuando una meta queda totalmente financiada, su monto mensual no vuelve sin más a los gastos. Tether-Zero pregunta a dónde debe ir: a otra meta, a tu plan de deudas si usas uno, o de vuelta al presupuesto."
+      },
+      "export": {
+        "heading": "Llévate el plan",
+        "p1": "En la tarjeta del plan, <strong>Exportar CSV</strong> te da una copia para hoja de cálculo y <strong>Agregar al calendario</strong> descarga tus próximos aportes en el calendario que ya consultas. Para el PDF de una sola meta, abre <strong>Ver calendario</strong> y elige <strong>Exportar PDF</strong>."
+      },
+      "cta": {
+        "heading": "Dale a cada meta un siguiente paso",
+        "body": "Comienza tu prueba gratuita de 30 días, crea una meta de ahorro y mira lo que este mes le pide.",
         "button": "Comienza tu prueba gratuita de 30 días"
       }
     },

@@ -17,6 +17,7 @@ import { SCREENSHOTS } from "@/content/assets";
 import type { Locale } from "@/i18n/config";
 
 const debtCrusher = SPOTLIGHTS.find((s) => s.id === "debt-crusher")!;
+const goals = SPOTLIGHTS.find((s) => s.id === "goals")!;
 const insights = SPOTLIGHTS.find((s) => s.id === "insights")!;
 const coach = SPOTLIGHTS.find((s) => s.id === "coach")!;
 
@@ -97,8 +98,9 @@ export async function HomePage({ locale }: { locale: Locale }) {
             </div>
           }
         />
-        <Spotlight spotlight={insights} asset={SCREENSHOTS.insights} locale={locale} alt />
-        <Spotlight spotlight={coach} asset={SCREENSHOTS.coach} locale={locale} />
+        <Spotlight spotlight={goals} asset={SCREENSHOTS.goals} locale={locale} alt />
+        <Spotlight spotlight={insights} asset={SCREENSHOTS.insights} locale={locale} />
+        <Spotlight spotlight={coach} asset={SCREENSHOTS.coach} locale={locale} alt />
 
         <ComparisonTable locale={locale} />
         <Pricing />
